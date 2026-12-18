@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "xyskydive",
+    "description": "在对话输入框下方显示「能力探测」面板：启动/停止探测当前模型路由，并把每一步结果日志显示在面板上。",
+    "detail": "docs/DETAIL.md"
+  }
+}

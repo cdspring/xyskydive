@@ -1,0 +1,4 @@
+# Bundle layer for xyskydive. Adds only our own plugin row.
+- insert:
+    - id: xyskydive
+      name: xyskydive

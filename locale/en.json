@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "xyskydive",
+    "description": "Adds a capability-probe panel under the chat composer: start/stop buttons that probe the configured model route and stream the result log.",
+    "detail": "docs/DETAIL.md"
+  }
+}
